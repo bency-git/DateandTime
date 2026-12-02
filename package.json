@@ -1,0 +1,23 @@
+{
+  "name": "bencydatetime",
+  "version": "1.0.0",
+  "description": "show time",
+  "homepage": "https://github.com/bency-git/DateandTime#readme",
+  "bugs": {
+    "url": "https://github.com/bency-git/DateandTime/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bency-git/DateandTime.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "moment": "^2.29.0"
+  }
+}
